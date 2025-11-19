@@ -1,0 +1,20 @@
+set timing_input_port_default_clock true
+create_clock -name clk -period 100.0 -waveform { 0.0 50.0 } clk
+set_clock_uncertainty 0.0 clk
+
+## IO TIMING CONSTRAINTS
+set_output_delay 0.010000 input_matrix1_rsc_RAM_dualRW_data_in -clock clk
+set_output_delay 0.010000 input_matrix1_rsc_RAM_dualRW_addr -clock clk
+set_output_delay 0.010000 input_matrix1_rsc_RAM_dualRW_re -clock clk
+set_output_delay 0.010000 input_matrix1_rsc_RAM_dualRW_we -clock clk
+set_input_delay 2.000000 input_matrix1_rsc_RAM_dualRW_data_out -clock clk
+set_output_delay 0.010000 input_matrix2_rsc_RAM_dualRW_data_in -clock clk
+set_output_delay 0.010000 input_matrix2_rsc_RAM_dualRW_addr -clock clk
+set_output_delay 0.010000 input_matrix2_rsc_RAM_dualRW_re -clock clk
+set_output_delay 0.010000 input_matrix2_rsc_RAM_dualRW_we -clock clk
+set_input_delay 2.000000 input_matrix2_rsc_RAM_dualRW_data_out -clock clk
+set_output_delay 0.010000 output_rsc_RAM_dualRW_data_in -clock clk
+set_output_delay 0.010000 output_rsc_RAM_dualRW_addr -clock clk
+set_output_delay 0.010000 output_rsc_RAM_dualRW_re -clock clk
+set_output_delay 0.010000 output_rsc_RAM_dualRW_we -clock clk
+set_input_delay 2.000000 output_rsc_RAM_dualRW_data_out -clock clk
